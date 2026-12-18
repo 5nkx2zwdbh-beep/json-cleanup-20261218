@@ -5,6 +5,10 @@
 // before -2 and 2 before 10. Every field of a surviving record is
 // preserved exactly as parsed. Reads stdin, or /input/<id>.in
 // files when the harness provides them, writing /output/<id>.out.
+// Revised after the first submission: the sort comparator now
+// spells out the negative-id case, because numeric order is the
+// whole point of this sprint and lexicographic order would put
+// -2 before -10 and 10 before 2.
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
